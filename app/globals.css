@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #B5845A;
+  --accent-light: #D4956A;
+  --bg-from: #F5ECD7;
+  --bg-to: #E8D5B7;
+  --card-bg: rgba(255, 255, 255, 0.7);
+  --shadow: 0 8px 32px rgba(181, 132, 90, 0.15);
+}
+
+body {
+  font-family: var(--font-lato), sans-serif;
+  background: linear-gradient(135deg, var(--bg-from) 0%, var(--bg-to) 100%);
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-playfair), serif;
+}
